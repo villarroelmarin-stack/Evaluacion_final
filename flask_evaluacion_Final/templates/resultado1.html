@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Resultado Ejercicio 1{% endblock %}
+{% block content %}
+  <h2>Resultado</h2>
+  <div class="card">
+    <p>Comprador: <strong>{{ nombre }}</strong> ({{ edad }} años)</p>
+    <p>Cantidad: <strong>{{ cantidad }}</strong></p>
+    <p>Total sin descuento: <strong>${{ "{:,}".format(total_sin_desc).replace(",", ".") }}</strong></p>
+    <p>Descuento aplicado: <strong>{{ desc_por }}%</strong></p>
+    <p>Total a pagar: <strong>${{ "{:,}".format(total_desc).replace(",", ".") }}</strong></p>
+    <a class="btn purple" href="{{ url_for('ejercicio1') }}">Volver</a>
+  </div>
+{% endblock %}

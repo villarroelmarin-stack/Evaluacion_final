@@ -1,0 +1,33 @@
+:root{
+  --bg:#0e1117; --fg:#e6edf3; --muted:#9aa7b1;
+  --primary:#3b82f6; --secondary:#22c55e;
+  --purple:#7c3aed;               /* Botón 1 morado */
+  --card:#151a23; --border:#223043; --ok:#10b981; --bad:#ef4444;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}
+.container{max-width:900px;margin-inline:auto;padding:16px}
+
+.topbar{background:#0b0f15;border-bottom:1px solid var(--border)}
+.logo a{text-decoration:none}
+nav{display:flex;gap:10px;align-items:center}
+
+.btn{display:inline-block;background:var(--primary);color:#fff;padding:10px 14px;border-radius:var(--radius);text-decoration:none;border:0}
+.btn:hover{opacity:.9}
+.btn.secondary{background:var(--secondary)}
+.btn.lg{padding:14px 18px}
+
+/* Variante morada */
+.btn.purple{background:var(--purple);}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:grid;gap:10px}
+label{display:grid;gap:6px}
+input{padding:10px;border-radius:10px;border:1px solid var(--border);background:#0e141c;color:var(--fg)}
+.hint{color:var(--muted);margin:0}
+.alert{background:#1f2937;border-left:4px solid var(--bad);padding:8px 12px;border-radius:8px;margin:12px 0}
+.card.ok{border-color:var(--ok)}
+.card.bad{border-color:var(--bad)}
+.footer{border-top:1px solid var(--border);margin-top:24px;padding:12px 0;color:var(--muted)}

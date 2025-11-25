@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Ejercicio 1{% endblock %}
+{% block content %}
+  <h2>Compra de pintura</h2>
+  <form method="post" class="card">
+    <label>Nombre
+      <input type="text" name="nombre" required>
+    </label>
+    <label>Edad
+      <input type="number" name="edad" min="0" required>
+    </label>
+    <label>Cantidad de tarros
+      <input type="number" name="cantidad" min="1" required>
+    </label>
+    <p class="hint">Precio unitario: $9.000</p>
+    <button type="submit" class="btn purple">Calcular</button>
+  </form>
+{% endblock %}

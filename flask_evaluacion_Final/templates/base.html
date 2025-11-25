@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>{% block title %}Evaluación Flask{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="logo"><a href="{{ url_for('index') }}">Evaluación Flask</a></h1>
+      <nav>
+        <!-- Botón 1 morado -->
+        <a class="btn purple" href="{{ url_for('ejercicio1') }}">Ejercicio 1</a>
+        <a class="btn secondary" href="{{ url_for('ejercicio2') }}">Ejercicio 2</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% with msgs = get_flashed_messages() %}
+      {% if msgs %}
+        <div class="alert">
+          {% for m in msgs %}<p>{{ m }}</p>{% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2025 • Flask • HTML • CSS</div>
+  </footer>
+</body>
+</html>
+

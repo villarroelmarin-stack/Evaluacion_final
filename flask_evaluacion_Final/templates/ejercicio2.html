@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Ejercicio 2{% endblock %}
+{% block content %}
+  <h2>Login</h2>
+  <form method="post" class="card">
+    <label>Usuario
+      <input type="text" name="usuario" required>
+    </label>
+    <label>Contraseña
+      <input type="password" name="password" required>
+    </label>
+    <button type="submit" class="btn secondary">Ingresar</button>
+    <p class="hint">Usuarios definidos: juan/admin · pepe/user</p>
+  </form>
+{% endblock %}
